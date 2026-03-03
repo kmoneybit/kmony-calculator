@@ -1,0 +1,87 @@
+ body{
+ /* background-image: url("./Demon\ Slayer\ Obanai\ ogari.jpg"); */
+width: auto; 
+}
+main{
+    width: max-content;
+    padding: 1rem;
+    background-color:black;
+    border: 3px solid orange;
+    border-radius: 2rem;
+    margin: auto;
+    margin-top: 8rem;
+    margin-top: 1rem;
+    background-image: url("./Demon\ Slayer\ Obanai\ ogari.jpg");
+   background-size: cover;
+   background-position: center;
+}
+
+#output{
+    height: 30px;
+    margin-top: 1rem;
+    color: orange;
+    padding: 1rem; 
+    margin-bottom: 1rem;
+    background-color: white;
+    border-radius: 1rem;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    border: 3px solid orange;
+    width: 200px;
+    height: 40px;
+    font-size: 30px;
+}
+
+.buttons{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(4, 3rem);
+    color: rgb(241, 86, 20);
+}
+
+button{
+    padding: 1rem;
+    border: none;
+    border-radius: 50%;
+    font-weight: 2px;
+    width: 50px;
+}
+button:hover{
+    background-color: rgb(176, 175, 173);
+    font-weight: 700;
+    width: 52px;
+}
+.number{
+    background-color: orange;
+    color: white;
+}
+.number:hover{
+background-color: rgb(122, 82, 8);
+}
+.tr{
+    background-color: rgb(92, 7, 7);
+    color: white;
+    display: block;
+}
+.tr:hover{
+    background-color: rgb(64, 6, 6) ;
+
+}
+a{
+    border-radius: 5px; 
+    width: 100px; 
+    background-color: white;
+    color: rgb(255, 140, 0);
+    text-decoration: none;
+    font-weight:10px;
+     display: flex; */
+     align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a:hover{
+background-color: orange;
+color: white;
+
+} 
